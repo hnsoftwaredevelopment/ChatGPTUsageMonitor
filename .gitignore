@@ -1,0 +1,15 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+.env*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+*.log
+artifacts/
+local-data/
+secrets/
+TestResults/
